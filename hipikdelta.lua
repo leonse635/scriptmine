@@ -8,8 +8,8 @@ local CoreGui = game:GetService("CoreGui")
 -- =========================================================
 -- КОНФИГ КЛЮЧА
 -- =========================================================
-local VALID_KEY   = "hipik"
-local KEY_DAYS    = 30
+local VALID_KEY   = "i3j8j38jm129km18n2uhn28ujnw7uj1ik"
+local KEY_DAYS    = 1
 local STORAGE_FILE = "scriptmine_key.txt"
 
 -- =========================================================
