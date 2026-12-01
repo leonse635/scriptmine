@@ -10,7 +10,7 @@ local UserInputService = game:GetService("UserInputService")
 -- =========================================================
 -- КОНФИГ КЛЮЧА
 -- =========================================================
-local VALID_KEY    = "vaz"
+local VALID_KEY    = "89999kwklw"
 local KEY_DAYS     = 30
 local STORAGE_FILE = "scriptmine_key.txt"
 
