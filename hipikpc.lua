@@ -10,7 +10,7 @@ local UserInputService = game:GetService("UserInputService")
 -- =========================================================
 -- КОНФИГ КЛЮЧА
 -- =========================================================
-local VALID_KEY    = "hipik"
+local VALID_KEY    = "92ie9k3ou23n8j29jw98j39j38j2"
 local KEY_DAYS     = 30
 local STORAGE_FILE = "scriptmine_key.txt"
 
