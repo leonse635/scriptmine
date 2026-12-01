@@ -8,8 +8,8 @@ local CoreGui = game:GetService("CoreGui")
 -- =========================================================
 -- КОНФИГ КЛЮЧА
 -- =========================================================
-local VALID_KEY    = "vaz"
-local KEY_DAYS     = 30
+local VALID_KEY    = "7uh34e78uj38ik28uj36yh3yh5t7uj2"
+local KEY_DAYS     = 1
 local STORAGE_FILE = "scriptmine_key.txt"
 
 -- =========================================================
